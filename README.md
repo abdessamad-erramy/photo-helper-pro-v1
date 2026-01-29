@@ -11,6 +11,7 @@ The application provides a clean graphical interface for performing common image
 Photo Helper Pro is designed for students, beginners, and anyone who wants a simple yet powerful desktop photo editor without relying on heavy professional software.  
 The project focuses on clarity, usability, and clean Python architecture.
 
+## screenshot
 <div text_aligne = "centre" >
   <img src="assets/screenshots/Capture d’écran 2026-01-27 220716.png" />
 </div>
